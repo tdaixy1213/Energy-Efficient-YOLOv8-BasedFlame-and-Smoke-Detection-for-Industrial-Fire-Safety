@@ -1,0 +1,1 @@
+# Energy-Efficient-YOLOv8-BasedFlame-and-Smoke-Detection-for-Industrial-Fire-Safety
